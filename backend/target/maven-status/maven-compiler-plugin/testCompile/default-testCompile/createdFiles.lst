@@ -1,0 +1,6 @@
+com/seekerhut/pdf2word/GeminiConfigLoaderTest.class
+com/seekerhut/pdf2word/PageRangeParserTest.class
+com/seekerhut/pdf2word/service/GeminiOcrServiceTest.class
+com/seekerhut/pdf2word/service/DocxServiceTest.class
+com/seekerhut/pdf2word/service/JobLogServiceTest.class
+com/seekerhut/pdf2word/service/XmlFragmentServiceTest.class

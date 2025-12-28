@@ -1,0 +1,3 @@
+Base URL: https://www.packyapi.com/v1
+API Key: sk-inI2DV7b8KpdALlBSCiupmpWpKFcnMLcAItL8FrDCAYjj49g
+Model Name: gemini-3-pro-preview

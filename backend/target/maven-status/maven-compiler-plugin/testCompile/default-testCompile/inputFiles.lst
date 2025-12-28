@@ -1,0 +1,6 @@
+/home/ubuntu/pdfToWord_web/backend/src/test/java/com/seekerhut/pdf2word/service/GeminiOcrServiceTest.java
+/home/ubuntu/pdfToWord_web/backend/src/test/java/com/seekerhut/pdf2word/service/XmlFragmentServiceTest.java
+/home/ubuntu/pdfToWord_web/backend/src/test/java/com/seekerhut/pdf2word/service/DocxServiceTest.java
+/home/ubuntu/pdfToWord_web/backend/src/test/java/com/seekerhut/pdf2word/PageRangeParserTest.java
+/home/ubuntu/pdfToWord_web/backend/src/test/java/com/seekerhut/pdf2word/GeminiConfigLoaderTest.java
+/home/ubuntu/pdfToWord_web/backend/src/test/java/com/seekerhut/pdf2word/service/JobLogServiceTest.java

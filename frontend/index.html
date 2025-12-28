@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF 转 Word 服务</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="site-header">
+        <div>
+          <h1>PDF 转 Word</h1>
+          <p>内部单租户转换服务</p>
+        </div>
+        <div class="status-bar" id="statusBar">未登录</div>
+      </header>
+
+      <section class="card" id="loginCard">
+        <h2>登录</h2>
+        <p>请输入固定密码登录。</p>
+        <div class="form-row">
+          <input id="passwordInput" type="password" placeholder="固定密码" />
+          <button id="loginBtn">登录</button>
+        </div>
+        <div class="hint" id="loginHint"></div>
+      </section>
+
+      <section class="card hidden" id="mainCard">
+        <div class="card-header">
+          <h2>新建转换任务</h2>
+          <button id="logoutBtn" class="ghost">退出登录</button>
+        </div>
+        <div class="form-grid">
+          <div>
+            <label>选择 PDF 文件</label>
+            <input id="fileInput" type="file" accept="application/pdf" />
+          </div>
+          <div>
+            <label>页码范围（可选）</label>
+            <input id="pageRangeInput" placeholder="例如: 1-3,5" />
+          </div>
+          <div class="align-end">
+            <button id="uploadBtn">开始转换</button>
+          </div>
+        </div>
+        <div class="hint" id="uploadHint"></div>
+      </section>
+
+      <section class="card hidden" id="jobsCard">
+        <div class="card-header">
+          <h2>历史任务</h2>
+          <button id="refreshBtn" class="ghost">刷新</button>
+        </div>
+        <div class="jobs-grid" id="jobsGrid"></div>
+      </section>
+
+      <section class="card hidden" id="detailCard">
+        <div class="card-header">
+          <h2>任务详情</h2>
+          <button id="closeDetailBtn" class="ghost">关闭</button>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-meta">
+            <div class="detail-title" id="detailTitle">-</div>
+            <div class="detail-status">
+              <span class="tag" id="detailStatus">-</span>
+              <span class="detail-stage" id="detailStage">-</span>
+            </div>
+            <div class="detail-stats" id="detailStats">-</div>
+            <div class="progress detail-progress" id="detailProgress"><span></span></div>
+            <div class="detail-error" id="detailError"></div>
+          </div>
+          <div class="detail-logs">
+            <div class="detail-logs-header">
+              <span>日志</span>
+              <button id="refreshLogsBtn" class="ghost">刷新日志</button>
+            </div>
+            <pre id="logsContainer" class="logs-container">暂无日志</pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="card hidden" id="previewCard">
+        <div class="card-header">
+          <h2>预览</h2>
+          <button id="closePreviewBtn" class="ghost">关闭</button>
+        </div>
+        <div id="previewContainer" class="preview-container"></div>
+      </section>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

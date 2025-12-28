@@ -1,0 +1,103 @@
+<w:tbl>
+  <w:tblPr>
+    <w:tblW w:w="0" w:type="auto"/>
+    <w:tblBorders>
+      <w:bottom w:val="single" w:sz="12" w:space="0" w:color="000000"/>
+    </w:tblBorders>
+    <w:tblLayout w:type="fixed"/>
+  </w:tblPr>
+  <w:tblGrid>
+    <w:gridCol w:w="4000"/>
+    <w:gridCol w:w="2500"/>
+    <w:gridCol w:w="3500"/>
+  </w:tblGrid>
+  <w:tr>
+    <w:tc>
+      <w:tcPr>
+        <w:tcW w:w="4000" w:type="dxa"/>
+        <w:vAlign w:val="center"/>
+      </w:tcPr>
+      <w:p>
+        <w:pPr>
+          <w:jc w:val="left"/>
+        </w:pPr>
+        <w:r>
+          <w:t>[IMAGE] 上海和运工程咨询有限公司</w:t>
+        </w:r>
+        <w:r>
+          <w:br/>
+          <w:t xml:space="preserve">       SHANGHAI HEYUN ENGINEERING CONSULTING CO., LTD.</w:t>
+        </w:r>
+      </w:p>
+    </w:tc>
+    <w:tc>
+      <w:tcPr>
+        <w:tcW w:w="2500" w:type="dxa"/>
+        <w:vAlign w:val="center"/>
+      </w:tcPr>
+      <w:p>
+        <w:pPr>
+          <w:jc w:val="center"/>
+        </w:pPr>
+        <w:r>
+          <w:rPr>
+            <w:rFonts w:hint="eastAsia"/>
+          </w:rPr>
+          <w:t>设计变更管理</w:t>
+        </w:r>
+      </w:p>
+    </w:tc>
+    <w:tc>
+      <w:tcPr>
+        <w:tcW w:w="3500" w:type="dxa"/>
+        <w:vAlign w:val="center"/>
+      </w:tcPr>
+      <w:p>
+        <w:pPr>
+          <w:jc w:val="left"/>
+        </w:pPr>
+        <w:r>
+          <w:t>编号：HYS-SHHY-GL1-009</w:t>
+        </w:r>
+      </w:p>
+      <w:p>
+        <w:pPr>
+          <w:jc w:val="left"/>
+        </w:pPr>
+        <w:r>
+          <w:t>版本：5</w:t>
+        </w:r>
+      </w:p>
+    </w:tc>
+  </w:tr>
+</w:tbl><w:p>
+  <w:pPr>
+    <w:spacing w:before="300" w:after="300"/>
+    <w:jc w:val="center"/>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:hint="eastAsia"/>
+      <w:sz w:val="36"/>
+      <w:szCs w:val="36"/>
+    </w:rPr>
+    <w:t>目 录</w:t>
+  </w:r>
+</w:p><w:p>
+  <w:pPr>
+    <w:tabs>
+      <w:tab w:val="right" w:leader="dot" w:pos="9000"/>
+    </w:tabs>
+    <w:spacing w:line="360" w:lineRule="auto"/>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:b/>
+    </w:rPr>
+    <w:t>1 目的</w:t>
+  </w:r>
+  <w:r>
+    <w:tab/>
+    <w:t>4</w:t>
+  </w:r>
+</w:p>

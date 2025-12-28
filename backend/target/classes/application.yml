@@ -1,0 +1,47 @@
+server:
+  port: 8080
+
+pdf2word:
+  storage:
+    root: ./data
+    uploads: ${pdf2word.storage.root}/uploads
+    outputs: ${pdf2word.storage.root}/outputs
+    previews: ${pdf2word.storage.root}/previews
+    jobs: ${pdf2word.storage.root}/jobs
+    logs: ${pdf2word.storage.root}/logs
+    xml: ${pdf2word.storage.root}/xml
+  auth:
+    password: "changeme"
+  gemini:
+    configFile: ""
+    baseUrl: "https://www.packyapi.com/v1"
+    apiKey: "sk-inI2DV7b8KpdALlBSCiupmpWpKFcnMLcAItL8FrDCAYjj49g"
+    model: "gemini-3-pro-preview"
+    imageModel: "gemini-3-pro-preview"
+    timeoutSeconds: 120
+  processing:
+    dpi: 220
+    maxPreviewPages: 8
+    singleThread: true
+    xml:
+      enabled: true
+      pageBreak: true
+      pageSizeMode: "FollowPdf"
+      templatePath: ""
+      storeFragments: true
+      tableStrategy: "gemini"
+      prompt: |
+        你是 WordprocessingML 排版引擎。请根据提供的单页扫描图生成 Word XML 片段。
+        要求：
+        1) 仅输出 XML 片段（允许顶级节点：w:p、w:tbl、w:sdt、w:bookmarkStart、w:bookmarkEnd）。
+        2) 不要输出 w:document、w:body、w:sectPr、页眉页脚、批注、脚注等结构。
+        3) 逐行识别文字，保持段落、对齐、缩进、编号、标题层级尽量接近原图。
+        4) 换行用 w:br；新段落用 w:p；表格必须包含 w:tblGrid 与合并单元格信息。
+        5) 图片不输出，遇到图片用一个段落文本 [IMAGE] 代替。
+        6) 不要添加解释、注释、markdown、代码围栏。
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: -1
+      max-request-size: -1

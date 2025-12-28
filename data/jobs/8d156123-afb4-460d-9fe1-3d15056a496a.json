@@ -1,0 +1,13 @@
+{
+  "id" : "8d156123-afb4-460d-9fe1-3d15056a496a",
+  "filename" : "test1.pdf",
+  "status" : "COMPLETED",
+  "stage" : "completed",
+  "progress" : 100,
+  "pageCount" : 7,
+  "processedPages" : 7,
+  "createdAt" : "2025-12-28T07:59:07.282557709Z",
+  "updatedAt" : "2025-12-28T08:04:15.402899432Z",
+  "outputPath" : "/app/data/outputs/8d156123-afb4-460d-9fe1-3d15056a496a.docx",
+  "previewPages" : [ 1, 2, 3, 4, 5, 6, 7 ]
+}

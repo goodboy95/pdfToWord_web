@@ -1,0 +1,13 @@
+{
+  "id" : "b78b0dc6-94f8-4522-814a-98aaf4f05862",
+  "filename" : "test1.pdf",
+  "status" : "COMPLETED",
+  "stage" : "completed",
+  "progress" : 100,
+  "pageCount" : 7,
+  "processedPages" : 7,
+  "createdAt" : "2025-12-28T08:37:45.784770628Z",
+  "updatedAt" : "2025-12-28T08:47:53.429003275Z",
+  "outputPath" : "/app/data/outputs/b78b0dc6-94f8-4522-814a-98aaf4f05862.docx",
+  "previewPages" : [ 1, 2, 3, 4, 5, 6, 7 ]
+}
